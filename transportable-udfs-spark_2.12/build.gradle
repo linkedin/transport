@@ -36,6 +36,15 @@ dependencies {
   }
   testImplementation('com.fasterxml.jackson.module:jackson-module-paranamer:2.6.7')
   testImplementation project(path: ':transportable-udfs-type-system', configuration: 'tests')
+  constraints {
+    implementation 'org.apache.spark:spark-core_2.12:3.3.3'
+    implementation 'commons-beanutils:commons-beanutils:1.9.4'
+    implementation 'org.apache.commons:commons-text:1.10.0'
+    implementation 'com.google.code.gson:gson:2.8.9'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.11'
+    implementation 'com.fasterxml.jackson.core:jackson-core:2.18.11'
+    implementation 'org.apache.ivy:ivy:2.5.1'
+  }
 }
 
 task jarTests(type: Jar, dependsOn: testClasses) {

@@ -16,6 +16,16 @@ dependencies {
     exclude group: 'org.apache.calcite'
     exclude group: 'org.pentaho'
   }
+  constraints {
+    implementation 'org.apache.ant:ant:1.10.9'
+    implementation 'org.apache.thrift:libthrift:0.24.0'
+    implementation 'org.apache.httpcomponents.core5:httpcore5:5.4.3'
+    implementation 'org.apache.httpcomponents.core5:httpcore5-h2:5.4.3'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.11'
+    implementation 'com.fasterxml.jackson.core:jackson-core:2.18.11'
+    implementation 'com.google.code.gson:gson:2.8.9'
+    implementation 'org.apache.ivy:ivy:2.5.1'
+  }
 }
 
 task jarTests(type: Jar, dependsOn: testClasses) {

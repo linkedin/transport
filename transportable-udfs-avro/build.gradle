@@ -5,6 +5,10 @@ dependencies {
   implementation project(':transportable-udfs-type-system')
   implementation('org.apache.avro:avro:1.11.4')
   testImplementation project(path: ':transportable-udfs-type-system', configuration: 'tests')
+  constraints {
+    implementation 'com.fasterxml.jackson.core:jackson-core:2.18.11'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.11'
+  }
 }
 
 task jarTests(type: Jar, dependsOn: testClasses) {

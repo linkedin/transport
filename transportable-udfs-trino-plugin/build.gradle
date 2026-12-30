@@ -20,6 +20,10 @@ dependencies {
   }
   compileOnly(group:'io.trino', name: 'trino-spi', version: project.ext.'trino-version')
   testImplementation (group:'io.trino', name: 'trino-main', version: project.ext.'trino-version')
+  constraints {
+    implementation 'com.fasterxml.jackson.core:jackson-core:2.18.11'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.11'
+  }
 }
 
 // packaging as a shaded jar following the guideline from Trino plugin
