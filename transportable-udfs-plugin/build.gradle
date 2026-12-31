@@ -12,10 +12,13 @@ dependencies {
   implementation project(':transportable-udfs-api')
   implementation project(':transportable-udfs-codegen')
   implementation ('com.google.guava:guava:24.1-jre')
-  implementation ('com.google.code.gson:gson:2.8.5')
+  implementation ('com.google.code.gson:gson:2.8.9')
   implementation ('com.github.johnrengelman.shadow:com.github.johnrengelman.shadow.gradle.plugin:7.1.2')
   testImplementation('org.spockframework:spock-core:1.1-groovy-2.4') {
     exclude group: 'org.codehaus.groovy'
+  }
+  constraints {
+    implementation 'org.apache.commons:commons-text:1.10.0'
   }
 }
 

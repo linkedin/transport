@@ -13,4 +13,7 @@ dependencies {
   runtimeOnly 'org.apache.hadoop:hadoop-mapreduce-client-core:2.7.4'
   testImplementation 'org.apache.hadoop:hadoop-common:2.7.4'
   testImplementation 'org.apache.hadoop:hadoop-mapreduce-client-core:2.7.4'
+  constraints {
+    implementation 'com.google.code.gson:gson:2.8.9'
+  }
 }

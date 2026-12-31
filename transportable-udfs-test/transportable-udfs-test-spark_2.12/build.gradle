@@ -29,4 +29,13 @@ dependencies {
   implementation('com.fasterxml.jackson.module:jackson-module-scala_2.12:2.7.9')
   implementation 'org.testng:testng:6.11'
   implementation 'org.slf4j:slf4j-simple:1.7.25'
+  constraints {
+    implementation 'org.apache.spark:spark-core_2.12:3.3.3'
+    implementation 'commons-beanutils:commons-beanutils:1.9.4'
+    implementation 'org.apache.commons:commons-text:1.10.0'
+    implementation 'com.google.code.gson:gson:2.8.9'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.11'
+    implementation 'com.fasterxml.jackson.core:jackson-core:2.18.11'
+    implementation 'org.apache.ivy:ivy:2.5.1'
+  }
 }
